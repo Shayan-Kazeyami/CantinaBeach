@@ -83,7 +83,7 @@ try {
   const draco = new DRACOLoader();
   draco.setDecoderPath(new URL('./three/examples/jsm/libs/draco/gltf/', import.meta.url).href);
   const loader = new GLTFLoader().setDRACOLoader(draco);
-  const asset = await loader.loadAsync(new URL('./dollhouse.glb', import.meta.url).href);
+  const asset = await loader.loadAsync(new URL('./dollhouse-89316159.glb', import.meta.url).href);
   draco.dispose();
   scene.add(asset.scene);
   const bounds = new THREE.Box3().setFromObject(asset.scene, true);
@@ -101,6 +101,7 @@ try {
   new ResizeObserver(fit).observe(stage);
   const joins = {
     ...{"bar_overhead":[[-1.4300000000000002,8.1,0.0],[-2.77,0,-5.6],8.3],"bar_soffit":{"position":[-0.66,1.60,-4.3],"target":[-1.77,2.5,-5.7],"fov":71},"bar_service":{"position":[-0.64,1.63,-3.9],"target":[-2.05,1.13,-6.5],"fov":72},"deck_threshold":[[-0.8999999999999986,0.71,-0.4399999999999995],[-10.72,-0.02,-7.41],1.25],"terrace":{"position":[-10.01,1.59,-0.35],"target":[-9.28,0.98,-3.6],"fov":52},"arcade":{"position":[-9.32,3.24,-9.98],"target":[-7.65,2.46,-9.16],"fov":41},"dining":{"position":[0.65,0.48,-4.97],"target":[0.02,0.24,-5.41],"fov":60},"drink":{"position":[8.13,1.34,-7.08],"target":[8.72,1.17,-5.24],"fov":64},"rack":{"position":[10.69,1.64,-7.41],"target":[10.7,0.83,-4.6],"fov":54},"restroom":{"position":[13.31,1.28,-7.8],"target":[14.05,1.05,-6.96],"fov":70},"marina_outer":[[3.3000000000000007,2.22,-4.210000000000001],[14.5,0.9,-9.7],5.7],"waterside":[[2.6799999999999997,1.2799999999999998,-3.530000000000001],[9.3,1.52,-10.12],6.8]},
+    lower_gallery: {position:[-3,-1.65,7],target:[-.4,-1.5,-.35],fov:44},
     entry: [[.82,.51,1], [5.14,1.168,.135], 4.227],
     bar: [[-1,.58,-.29], [-.02,1.98,-5.30], 7.5],
     glasses: [[-2.75,-.90,-.40], [-4.70,2.43,-5.20], 4.0],
