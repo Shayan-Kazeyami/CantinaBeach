@@ -25,19 +25,21 @@
   <script type="importmap">
     {"imports":{"three":"./three/build/three.module.js","three/addons/":"./three/examples/jsm/"}}
   </script>
-  <script type="module" src="./viewer-fullscreen.js?v=20261129"></script>
+  <script type="module" src="./viewer-r12-perspective.js?v=326ae1a6p1"></script>
 </head>
 <body>
   <main>
     <header>
       <details id="viewer-controls"><summary>View controls</summary>
-      <nav aria-label="Camera views"><h1>Mad Beach Cantina</h1><p>Roof-off dollhouse</p>
-        <a class="version" href="./dollhouse-89316159.glb" download>Download GLB</a>
+      <nav aria-label="Camera views"><h1>Mad Beach Cantina</h1><p>R12 · Roof-off dollhouse</p>
+        <a class="version" href="./dollhouse-326ae1a6.glb" download>Download GLB</a>
         <a class="version" href="./reviewed/">Reviewed parts</a>
         <a class="version" href="./working.html">Working preview</a>
-        <a href="./fixture-lighting.html">Latest spotlight preview</a>
+        <a href="./fixture-lighting.html?view=dining_spots">Dining spotlight view</a>
         <select id="inspect" aria-label="Inspect a join" disabled>
-          <option value="">Inspect a join</option>
+          <option value="">Dollhouse overview</option>
+          <option value="dining_spots">Dining spotlights</option>
+          <option value="booths">Booth pendants</option>
           <option value="bar_overhead">Red canopy from above</option>
           <option value="bar_soffit">Red canopy from the aisle</option>
           <option value="bar_service">Rear bar workstations</option>
